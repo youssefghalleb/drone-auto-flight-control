@@ -1,0 +1,8 @@
+.mamba-env/
+.venv/
+.venv311/
+__pycache__/
+*.py[cod]
+.DS_Store
+mission_report.json
+simulation.log
